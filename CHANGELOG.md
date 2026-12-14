@@ -33,6 +33,9 @@ All notable changes to MessagePassingRulesBase.jl are documented here. The forma
 ### Changed
 
 - Requires BayesBase 1.7, which defines the expectation protocol.
+- The weekly run (`Weekly.yml`) builds the documentation too, so a dependency that breaks it,
+  such as a site whose names it links to, shows within a week; the guide *Your own rule package*
+  says so, as the template has it.
 
 ## [1.1.3] - 2026-10-25
 

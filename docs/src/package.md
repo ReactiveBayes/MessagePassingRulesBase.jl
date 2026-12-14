@@ -87,5 +87,6 @@ for each pull request, deleted when the pull request closes. The setup script pr
 steps that need you: a `DOCUMENTER_KEY` secret for the deployment, GitHub Pages from the
 `gh-pages` branch, and registration, by commenting `@JuliaRegistrator register` on a commit.
 TagBot then tags the release, and CompatHelper proposes new compat bounds as your dependencies
-release. Once a week, `Weekly.yml` runs the suite on the latest Julia with the latest release of
-every dependency, so a package that sees no commit still learns when a dependency breaks it.
+release. Once a week, `Weekly.yml` runs the suite and builds the documentation on the latest Julia
+with the latest release of every dependency, so a package that sees no commit still learns when a
+dependency breaks it or its documentation.
